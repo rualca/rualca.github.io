@@ -1,7 +1,7 @@
 ---
 title: "Asks for help"
 description: "A lead who never asks teaches the team that not knowing is a liability, and the bill lands on everyone else."
-pubDate: 2026-11-29
+pubDate: 2026-12-03
 tags: ["leadership", "management", "cto"]
 ---
 

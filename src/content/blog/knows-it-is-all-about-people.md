@@ -1,7 +1,7 @@
 ---
 title: "Knows it is all about people"
 description: "Projects rarely die from the stack. They die because nobody owned the boundary, or nobody said the thing that needed saying."
-pubDate: 2026-11-29
+pubDate: 2026-12-01
 tags: ["leadership", "management", "cto"]
 ---
 
