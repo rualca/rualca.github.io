@@ -25,3 +25,4 @@ dist-ssr
 
 # Astro build artifacts
 .astro/
+.git-credentials-local
